@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "@emotion/react",
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "allowJs": false,
+    "outDir": "dist",
+    "rootDir": "src",
+    "types": ["vite/client", "@emotion/react/types/css-prop"]
+  },
+  "include": ["src", "vite.config.ts"]
+}
